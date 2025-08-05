@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter Game UID</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0a192f;
+            color: #e6f1ff;
+            margin: 0;
+            padding: 0;
+        }
+        .banner {
+            text-align: center;
+            padding: 15px 0;
+            background-color: #112240;
+            margin-bottom: 30px;
+        }
+        .banner img {
+            max-height: 80px;
+        }
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: #112240;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            text-align: center;
+            color: #64ffda;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 12px;
+            background-color: #0a192f;
+            border: 1px solid #233554;
+            border-radius: 5px;
+            color: #e6f1ff;
+            font-size: 16px;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #0d7a5f;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            font-size: 16px;
+        }
+        .submit-btn:hover {
+            background-color: #64ffda;
+            color: #0a192f;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <img src="https://i.postimg.cc/6QhgC3kb/image-search-1752245026702.png" alt="Premium UC Banner">
+    </div>
+    
+    <div class="container">
+        <h1>Enter Your Game UID</h1>
+        <form action="payment.html" method="GET">
+            <div class="form-group">
+                <label for="uid">Game UID:</label>
+                <input type="text" id="uid" name="uid" placeholder="Enter your game UID" required>
+            </div>
+            <button type="submit" class="submit-btn">PROCEED TO PAYMENT</button>
+        </form>
+    </div>
+</body>
+</html>

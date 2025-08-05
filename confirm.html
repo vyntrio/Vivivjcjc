@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Confirmation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0a192f;
+            color: #e6f1ff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .banner {
+            text-align: center;
+            padding: 15px 0;
+            background-color: #112240;
+            position: fixed;
+            top: 0;
+            width: 100%;
+        }
+        .banner img {
+            max-height: 80px;
+        }
+        .container {
+            max-width: 500px;
+            margin: 100px auto 50px;
+            padding: 30px;
+            background-color: #112240;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+        h1 {
+            color: #ff6b6b;
+            margin-bottom: 20px;
+        }
+        .message {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        .contact {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #233554;
+        }
+        .home-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #0d7a5f;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .home-btn:hover {
+            background-color: #64ffda;
+            color: #0a192f;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <img src="https://i.postimg.cc/6QhgC3kb/image-search-1752245026702.png" alt="Premium UC Banner">
+    </div>
+    
+    <div class="container">
+        <h1>Payment Not Successful</h1>
+        <div class="message">
+            <p>We're sorry, but your payment could not be processed at this time.</p>
+            <p>Please check your payment details and try again.</p>
+            <p>If the amount was deducted from your account, contact our support with your UTR number.</p>
+        </div>
+        
+        <div class="contact">
+            <p>Contact support: support@premiumuc.com</p>
+            <a href="index.html" class="home-btn">RETURN TO HOME</a>
+        </div>
+    </div>
+</body>
+</html>
