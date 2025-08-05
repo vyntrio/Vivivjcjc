@@ -1,168 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Premium UC Purchase</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #0a192f;
-            color: #e6f1ff;
-            margin: 0;
-            padding: 0;
-        }
-        .banner {
-            text-align: center;
-            padding: 15px 0;
-            background-color: #112240;
-            margin-bottom: 30px;
-        }
-        .banner img {
-            max-height: 80px;
-        }
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        h1 {
-            text-align: center;
-            color: #64ffda;
-            margin-bottom: 40px;
-        }
-        .products {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 30px;
-        }
-        .product {
-            background-color: #112240;
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
-            transition: transform 0.3s ease;
-        }
-        .product:hover {
-            transform: translateY(-5px);
-        }
-        .product-img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-        }
-        .product-info {
-            padding: 20px;
-        }
-        .product-title {
-            font-size: 1.5rem;
-            margin: 0 0 10px;
-            color: #64ffda;
-        }
-        .product-price {
-            font-size: 1.2rem;
-            margin: 0 0 20px;
-            color: #e6f1ff;
-        }
-        .buy-now {
-            display: block;
-            width: 100%;
-            padding: 12px;
-            background-color: #0d7a5f;
-            color: white;
-            text-align: center;
-            text-decoration: none;
-            border: none;
-            border-radius: 5px;
-            font-weight: bold;
-            cursor: pointer;
-            transition: background-color 0.3s;
-        }
-        .buy-now:hover {
-            background-color: #64ffda;
-            color: #0a192f;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <title>Blinking Recharge Text</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .blinking-text {
+      font-size: 28px;
+      font-weight: bold;
+      text-align: center;
+      animation: blink 1s step-start infinite, colorChange 2s linear infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    @keyframes colorChange {
+      0%   { color: red; }
+      25%  { color: yellow; }
+      50%  { color: lime; }
+      75%  { color: cyan; }
+      100% { color: red; }
+    }
+  </style>
 </head>
 <body>
-    <div class="banner">
-        <img src="https://i.postimg.cc/6QhgC3kb/image-search-1752245026702.png" alt="Premium UC Banner">
-    </div>
-    
-    <div class="container">
-        <h1>Premium UC Packages</h1>
-        
-        <div class="products">
-            <!-- Product 1 -->
-            <div class="product">
-                <img src="https://i.postimg.cc/1tZRWF8y/image-search-1752389926343.jpg" alt="UC Package" class="product-img">
-                <div class="product-info">
-                    <h3 class="product-title">Basic UC Package</h3>
-                    <p class="product-price">₹299 - 2000 UC</p>
-                    <a href="uid.html" class="buy-now">BUY NOW</a>
-                </div>
-            </div>
-            
-            <!-- Product 2 -->
-            <div class="product">
-                <img src="https://i.postimg.cc/1tZRWF8y/image-search-1752389926343.jpg" alt="UC Package" class="product-img">
-                <div class="product-info">
-                    <h3 class="product-title">Standard UC Package</h3>
-                    <p class="product-price">₹599 - 4000 UC</p>
-                    <a href="uid.html" class="buy-now">BUY NOW</a>
-                </div>
-            </div>
-            
-            <!-- Product 3 -->
-            <div class="product">
-                <img src="https://i.postimg.cc/1tZRWF8y/image-search-1752389926343.jpg" alt="UC Package" class="product-img">
-                <div class="product-info">
-                    <h3 class="product-title">Premium UC Package</h3>
-                    <p class="product-price">₹999 - 8000 UC</p>
-                    <a href="uid.html" class="buy-now">BUY NOW</a>
-                </div>
-            </div>
-            
-            <!-- Product 4 -->
-            <div class="product">
-                <img src="https://i.postimg.cc/1tZRWF8y/image-search-1752389926343.jpg" alt="UC Package" class="product-img">
-                <div class="product-info">
-                    <h3 class="product-title">Advanced UC Package</h3>
-                    <p class="product-price">₹1499 - 12000 UC</p>
-                    <a href="uid.html" class="buy-now">BUY NOW</a>
-                </div>
-            </div>
-            
-            <!-- Product 5 -->
-            <div class="product">
-                <img src="https://i.postimg.cc/1tZRWF8y/image-search-1752389926343.jpg" alt="UC Package" class="product-img">
-                <div class="product-info">
-                    <h3 class="product-title">Elite UC Package</h3>
-                    <p class="product-price">₹1999 - 16200 UC</p>
-                    <a href="uid.html" class="buy-now">BUY NOW</a>
-                </div>
-            </div>
-            
-            <!-- Product 6 -->
-            <div class="product">
-                <img src="https://i.postimg.cc/1tZRWF8y/image-search-1752389926343.jpg" alt="UC Package" class="product-img">
-                <div class="product-info">
-                    <h3 class="product-title">Ultimate UC Package</h3>
-                    <p class="product-price">₹2999 - 20000 UC</p>
-                    <a href="uid.html" class="buy-now">BUY NOW</a>
-                </div>
-            </div>
-            
-            <!-- Product 7 -->
-            <div class="product">
-                <img src="https://i.postimg.cc/1tZRWF8y/image-search-1752389926343.jpg" alt="UC Package" class="product-img">
-                <div class="product-info">
-                    <h3 class="product-title">Mega UC Package</h3>
-                    <p class="product-price">₹4999 - 40000 UC</p>
-                    <a href="uid.html" class="buy-now">BUY NOW</a>
-                </div>
-            </div>
-        </div>
-    </div>
+  <div class="blinking-text">
+    RECHARGE 349 THIS NUMBER 7865975223
+  </div>
 </body>
 </html>
